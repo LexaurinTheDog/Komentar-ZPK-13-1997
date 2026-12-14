@@ -992,7 +992,7 @@ Klíčové je, že tato úprava **neruší** obecné užívání místních komu
 
 Obec může zónu vymezit i tak, že **stanoví časové a druhové omezení zásobování** — typicky pěší zóny v centrech měst, kde je vjezd zásobovacích vozidel povolen jen v ranních hodinách (např. 6:00–9:00).
 
-> **Judikatura — limity nařízení obce:** ÚS opakovaně dovodil (Pl. ÚS 56/05, Pl. ÚS 32/14), že nařízení obce o parkovacích zónách musí dodržovat **princip rovnosti** — diferenciace mezi rezidenty a nerezidenty je sice přípustná, ale musí být přiměřená a opřena o legitimní cíl (omezení dopravní zátěže, ochrana místních obyvatel). Nepřípustné jsou ceny, které ve své výši neodpovídají skutečným nákladům na správu zóny, nýbrž slouží jako skrytá sankce.
+> **Judikatura — limity nařízení obce:** ÚS opakovaně dovodil (Pl. ÚS 56/05), že nařízení obce o parkovacích zónách musí dodržovat **princip rovnosti** — diferenciace mezi rezidenty a nerezidenty je sice přípustná, ale musí být přiměřená a opřena o legitimní cíl (omezení dopravní zátěže, ochrana místních obyvatel). Nepřípustné jsou ceny, které ve své výši neodpovídají skutečným nákladům na správu zóny, nýbrž slouží jako skrytá sankce.
 
 #### F. Kazuistika
 
@@ -1004,7 +1004,7 @@ Obec může zónu vymezit i tak, že **stanoví časové a druhové omezení zá
 - *Komentované ustanovení:* § 23 odst. 1 — zmocnění obce vymezit nařízením oblasti placeného stání; písm. c) výslovně zahrnuje vedle osob s trvalým pobytem i vlastníky nemovitostí ve vymezené oblasti; cena „sjednaná v souladu s cenovými předpisy“.
 - *Související ustanovení téhož zákona:* § 19 odst. 1 (obecné užívání — zóny je nesmí fakticky vyprázdnit), § 23 odst. 2 (povinné dopravní značení zón).
 - *Související předpisy:* § 11 zákona č. 128/2000 Sb. (nařízení obce), zákon č. 526/1990 Sb., o cenách (věcné usměrnění, zákaz zneužití), čl. 1 a čl. 11 Listiny.
-- *Judikatura:* ÚS Pl. ÚS 56/05 a Pl. ÚS 32/14 (cit. v komentáři) — diferenciace rezident/nerezident je přípustná, je-li přiměřená a sleduje legitimní cíl; nepřípustná je cena fungující jako skrytá sankce neodpovídající nákladům správy zóny.
+- *Judikatura:* ÚS Pl. ÚS 56/05 (cit. v komentáři) — diferenciace rezident/nerezident je přípustná, je-li přiměřená a sleduje legitimní cíl; nepřípustná je cena fungující jako skrytá sankce neodpovídající nákladům správy zóny.
 
 **4. Subsumpce.** Legitimní cíl (ochrana parkovacích kapacit pro místní) je dán; zařazení vlastníků nemovitostí do zvýhodněné kategorie je v § 23 odst. 1 písm. c) výslovně předvídáno — nařízení, které vlastníka bez pobytu cenově staví na roveň cizím návštěvníkům, se od zákonného rámce odchyluje. Třicetinásobný rozdíl ceny bez nákladového odůvodnění indikuje nepřiměřenost; hodinová sazba pro návštěvníky je naopak v mezích regulace poptávky.
 
@@ -1421,7 +1421,7 @@ Pokud je reklamní zařízení zřízeno bez povolení (nebo v rozporu s ním), 
 
 Toto pravidlo je významným posílením postavení vlastníka PK proti reklamní lobby — předtím byla situace patová, neboť stavební zákon a zákon o PK nebyly koordinovány.
 
-> **Judikatura — reklamní zařízení:** NSS v rozsudku sp. zn. 1 As 16/2017 dovodil, že podmínka funkční vazby na provozovnu (§ 25 odst. 7 písm. d)) se uplatní i na **starší billboardy postavené před novelou** — provozovatel musí v okamžiku rozhodování o povolení (resp. obnově) prokázat existenci provozovny v rozhodné vzdálenosti. Toto rozhodnutí ukončilo dlouhodobé spory mezi reklamními agenturami a státem.
+> **Judikatura — reklamní zařízení:** NSS v rozsudku sp. zn. 7 As 144/2024 dovodil, že zpřísněná úprava reklamních zařízení zavedená novelou č. 196/2012 Sb. (včetně podmínky funkční vazby na provozovnu) se uplatní i na **starší zařízení povolená před novelou** — po uplynutí pětiletého přechodného období (čl. II bod 2 a 3 zákona č. 196/2012 Sb.) musí mít provozovatel povolení podle nové úpravy, jinak je povinen zařízení odstranit; zákaz retroaktivity ani legitimní očekávání tomu nebrání (srov. Pl. ÚS 21/17).
 
 #### F. Kazuistika
 
@@ -1433,7 +1433,7 @@ Toto pravidlo je významným posílením postavení vlastníka PK proti reklamn�
 - *Komentované ustanovení:* § 25 odst. 1 (povolení + souhlas vlastníka PK + PČR/MV), odst. 7 (kumulativní podmínky reklamy, trvání podmínek po celou dobu, oznamovací povinnost do 30 dnů a odnětí povolení), odst. 10 a 11 (odstranění nepovoleného reklamního zařízení vlastníkem/správcem PK, 3měsíční zveřejnění, likvidace).
 - *Související ustanovení téhož zákona:* § 31 (reklama v ochranném pásmu — odlišný režim), § 30 odst. 4 (rozšířená zóna viditelnosti u dálnic), §§ 42a, 42b (přestupky).
 - *Související předpisy:* stavební zákon (povolení stavby billboardu — výslovně nerozhodné pro postup dle § 25 odst. 10), SŘ (řízení o odnětí).
-- *Judikatura:* NSS 1 As 16/2017 (cit. v komentáři) — podmínka funkční vazby na provozovnu se uplatní i na zařízení povolená před novelou č. 268/2015 Sb.; provozovatel ji musí prokazovat při rozhodování o povolení.
+- *Judikatura:* NSS 7 As 144/2024 (cit. v komentáři) — zpřísněná úprava podle novely č. 196/2012 Sb. se uplatní i na zařízení povolená před touto novelou; po přechodném období je nutné povolení podle nové úpravy.
 
 **4. Subsumpce.** Při vydání povolení nebyla splněna podmínka odst. 7 písm. d) (provozovna 120 m > limit 50 m v zastavěném území) — povolení bylo vydáno v rozporu se zákonem (možnost přezkumného řízení). Zánikem autoservisu odpadla podmínka i fakticky; A porušila oznamovací povinnost (30 dnů), silniční správní úřad je povinen povolení odejmout. Po odnětí (či při neplatnosti) je zařízení provozováno bez povolení — nastupuje svépomocný režim odst. 10: odstranění na náklady vlastníka zařízení, bez ohledu na stavební povolení.
 
@@ -1443,7 +1443,7 @@ Toto pravidlo je významným posílením postavení vlastníka PK proti reklamn�
 
 #### G. Protiargumenty a rizika
 
-- **Ochrana nabytých práv / legitimní očekávání:** A namítne, že povolení bylo pravomocné a investice chráněná. Neutralizace: NSS 1 As 16/2017 — zákonné podmínky musí trvat po celou dobu; povolení vydané či udržované v rozporu s nimi legitimní očekávání nezakládá; oznamovací povinnost zániku podmínky leží na provozovateli.
+- **Ochrana nabytých práv / legitimní očekávání:** A namítne, že povolení bylo pravomocné a investice chráněná. Neutralizace: zákonné podmínky musí trvat po celou dobu; povolení vydané či udržované v rozporu s nimi legitimní očekávání nezakládá; oznamovací povinnost zániku podmínky leží na provozovateli.
 - **„Stavební úřad billboard povolil“:** neutralizace: § 25 odst. 10 výslovně stanoví, že odstranění proběhne bez ohledu na povolení stavebního úřadu — režimy jsou nezávislé.
 - **Slabá místa:** přesné určení hranice silničního pozemku/pomocného pozemku (geometrické zaměření) a měření vzdálenosti k provozovně; vymahatelnost nákladů po insolventních provozovatelích schránkových firem.
 
@@ -1640,7 +1640,7 @@ Nadměrné jízdy vyžadují individuální povolení (není-li kryta jízda OOP
 
 Pro chodce platí obdobný relativní koncept. Závada ve schůdnosti je nepředvídatelná změna stavu chodníku/MK/průjezdního úseku silnice. Klíčové zde je, že **úseky chodníku pokryté sněhem nebo náledím nejsou automaticky závadou ve schůdnosti** (chodec musí počítat se zimními podmínkami) — závadou je teprve **extrémní místo** (typicky vrstva ledu od stékající vody z poškozeného žlabu, zapomenuté schodiště, díra v dlažbě skrytá pod sněhem).
 
-> **Judikatura — závada ve sjízdnosti vs. obecný stav vozovky:** NS opakovaně judikoval (sp. zn. 25 Cdo 1146/2002, 25 Cdo 1106/2017, 25 Cdo 2114/2019), že **běžné výtluky, nerovnosti a opotřebení vozovky NEJSOU závadou ve sjízdnosti** — řidič je povinen se jim přizpůsobit. Závadou je teprve takový stav, který i obezřetný řidič jedoucí přiměřenou rychlostí nemůže zpozorovat a vyhnout se mu. Toto pojetí je v praxi často sporné — soudy zkoumají rozhled, rychlost, viditelnost, počasí a předchozí značení.
+> **Judikatura — závada ve sjízdnosti vs. obecný stav vozovky:** NS opakovaně judikoval (sp. zn. 25 Cdo 1495/2003, 25 Cdo 4042/2016, 25 Cdo 263/2022), že **běžné výtluky, nerovnosti a opotřebení vozovky NEJSOU závadou ve sjízdnosti** — řidič je povinen se jim přizpůsobit. Závadou je teprve takový stav, který i obezřetný řidič jedoucí přiměřenou rychlostí nemůže zpozorovat a vyhnout se mu. Toto pojetí je v praxi často sporné — soudy zkoumají rozhled, rychlost, viditelnost, počasí a předchozí značení.
 
 #### F. Kazuistika
 
@@ -1652,7 +1652,7 @@ Pro chodce platí obdobný relativní koncept. Závada ve schůdnosti je nepřed
 - *Komentované ustanovení:* § 26 odst. 1 (relativní pojetí sjízdnosti), odst. 3–5 (stavební stav, dopravně technický stav, povětrnostní situace), odst. 6 (závada ve sjízdnosti = nepředvídatelná změna).
 - *Související ustanovení téhož zákona:* § 19 odst. 1 věta druhá (povinnost uživatele přizpůsobit se stavu PK), § 27 odst. 2 (odpovědnost vlastníka/správce za závadu ve sjízdnosti), § 9 a § 27 odst. 6 (vlastník/správce).
 - *Související předpisy:* vyhláška č. 104/1997 Sb. (lhůty a technologie zimní údržby), zákon č. 361/2000 Sb. (§ 18 — přiměřená rychlost).
-- *Judikatura:* NS 31 Cdo 1621/2020 (cit. v komentáři — závada jako nenadálá a nepředvídatelná změna; předvídavost nelze zdvojovat v rámci spoluzavinění), NS 25 Cdo 1713/2008 (definice závady ve schůdnosti), NS 25 Cdo 1146/2002 a navazující (běžné opotřebení není závadou).
+- *Judikatura:* NS 31 Cdo 1621/2020 (cit. v komentáři — závada jako nenadálá a nepředvídatelná změna; předvídavost nelze zdvojovat v rámci spoluzavinění), NS 25 Cdo 1713/2008 (definice závady ve schůdnosti), NS 25 Cdo 1495/2003 a navazující (běžné opotřebení není závadou).
 
 **4. Subsumpce.** Stavební ani dopravně technický stav nejsou příčinou (vozovka i geometrie standardní). Rozhodná je kvalifikace námrazy: nešlo o plošnou zimní situaci (teploty nad nulou, suchá trasa) — průměrný řidič jedoucí přiměřeně neměl důvod očekávat led; zdrojem byla vada propustku známá správci. Naplněny jsou znaky odst. 6: lokální, nenadálá, nepředvídatelná změna sjízdnosti. Sporné: rychlost R za soumraku (možné částečné spoluzavinění dle § 2918 OZ — avšak jen pro „další projevy neobezřetnosti“, nikoli zdvojením testu předvídatelnosti).
 
@@ -1786,11 +1786,11 @@ Pro **schůdnost chodníků** stanoví prováděcí pravidla **obec svým naří
 
 > **Judikatura — § 27 v praxi:** Mezi klíčovými rozhodnutími NS k § 27 patří:
 >
-> - **NS 25 Cdo 1146/2002** — vymezení závady ve sjízdnosti vs. obecný stav vozovky.
-> - **NS 25 Cdo 1856/2008** — odpovědnost obce za úraz chodce na neudržovaném chodníku.
+> - **NS 25 Cdo 1495/2003** — vymezení závady ve sjízdnosti vs. obecný stav vozovky.
+> - **NS 25 Cdo 2393/2023** — odpovědnost obce za úraz chodce na neudržovaném chodníku (podle § 2910 o. z., nejde-li o závadu ve schůdnosti).
 > - **NS 25 Cdo 1956/2009** — náhrada škody za poškození vozidla výtlukem.
-> - **NS 25 Cdo 1097/2017** — liberace vlastníka při náhle vzniklé závadě.
-> - **NS 25 Cdo 1567/2019** — vztah § 27 ZPK a § 2910 OZ; § 27 jako speciální skutková podstata.
+> - **NS 25 Cdo 183/2021** — liberace vlastníka při náhle vzniklé závadě.
+> - **NS 31 Cdo 1621/2020** — vztah § 27 ZPK a § 2910 OZ; § 27 jako speciální skutková podstata.
 > - **ÚS Pl. ÚS 21/14** — ústavní souladnost přesunu odpovědnosti za schůdnost chodníků na obce (novela 97/2009 Sb.).
 
 #### F. Kazuistika
@@ -2275,7 +2275,7 @@ Bez kteréhokoli z těchto souhlasů povolení vydat nelze. Povolení je rozhodn
 - *Komentované ustanovení:* § 31 odst. 1 (povolovací režim reklamy v pásmu), odst. 2 (nezaměnitelnost, neoslňování), odst. 3 (u dálnic a silnic I. třídy navíc funkční vazba na provozovnu do 200 m), odst. 4 (předchozí souhlasy: vlastník nemovitosti, MV u dálnic / PČR jinde).
 - *Související ustanovení téhož zákona:* § 30 odst. 4 (rozšíření pásma na 250 m pro reklamní zařízení viditelná z dálnice — billboard ve 150 m do něj spadá), § 25 odst. 6 písm. c) bod 1 a odst. 7 (odlišný režim reklamy na samotné PK), § 40 a násl. (působnost úřadů), §§ 42a, 42b (přestupky).
 - *Související předpisy:* živnostenský zákon (§ 17 — pojem provozovny), stavební zákon (samostatné posouzení stavby pro reklamu); novely č. 196/2012 Sb. a č. 268/2015 Sb. (zpřísnění, přechodné období do 1. 9. 2017).
-- *Judikatura:* NSS 1 As 16/2017 (cit. v komentáři k § 25) — funkční vazbu na provozovnu musí provozovatel prokázat při každém rozhodování o povolení; smyslem je eliminace billboardů bez vztahu k místu, výklad výjimek je restriktivní.
+- *Judikatura:* NSS 7 As 144/2024 (cit. v komentáři k § 25) — novela č. 196/2012 Sb. (vazba na provozovnu do 200 m) se vztahuje i na reklamní zařízení povolená před ní; po pětiletém přechodném období bez nového povolení je vlastník musí odstranit; úprava nezasahuje do legitimního očekávání (srov. Pl. ÚS 21/17).
 
 **4. Subsumpce.** Zařízení je v rozšířené zóně viditelnosti (150 m < 250 m dle § 30 odst. 4) — režim § 31 se uplatní. Podmínky odst. 2 (nezaměnitelnost, neoslňování) by projekt splnit mohl; rozhodná je podmínka odst. 3: „provozovna“ musí reálně existovat v silničním ochranném pásmu do 200 m od zařízení a reklama ji musí označovat. Výdejní box 800 m daleko nesplňuje vzdálenost ani materiální znak provozovny ve vztahu k inzerovanému e-shopu; vazba je účelová. Chybí rovněž souhlas MV (odst. 4 písm. b)) — již proto nelze povolení vydat.
 
